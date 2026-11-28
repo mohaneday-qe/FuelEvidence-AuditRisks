@@ -11,14 +11,14 @@ The proposed solution is AWS-based.
 | `Fuel_Audit_CaseStudy_Report.docx` | The case study report (25 sections, 17 pages). The file to submit. |
 | `Fuel_Audit_CaseStudy_18_Slides.pptx` | The slide deck (18 slides). |
 | `fuel_audit.py` | Runnable Python script. Runs the checks from report section 7 on the real Excel log. Python 3, standard library only. No extra packages needed. |
-| `Distance_log_1.xlsx` | Sample distance log (Excel, 21 rows). Read by the script. |
-| `Distance_log_2.pdf` | Sample distance log (scanned PDF, 7 pages). |
-| `Fuel_Invoices.docx` | Sample fuel invoices (14 receipt images). |
-| `Assessment_Handout-DS-89382.pdf` | The assessment handout. |
+| `Distance log 1.xlsx` | Sample distance log (Excel, 21 rows). Read by the script. |
+| `Distance log 2.pdf` | Sample distance log (scanned PDF, 7 pages). |
+| `Fuel Invoices.docx` | Sample fuel invoices (14 receipt images). |
+| `Assessment Handout-DS-89382.pdf` | The assessment handout. |
 
 ## How to run the script
 
-1. Put `fuel_audit.py` and `Distance_log_1.xlsx` in the same folder.
+1. Put `fuel_audit.py` and `Distance log 1.xlsx` in the same folder.
 2. Run: `python fuel_audit.py`
 3. The script reads the Excel log, runs the checks, and prints the results.
 
@@ -35,4 +35,4 @@ A flag is not proof of an error or fraud. It tells the auditor what to check nex
 
 ## Source files
 
-The four input files (`Distance_log_1.xlsx`, `Distance_log_2.pdf`, `Fuel_Invoices.docx`, `Assessment_Handout-DS-89382.pdf`) are the originals, unmodified.
+The four input files (`Distance log 1.xlsx`, `Distance log 2.pdf`, `Fuel Invoices.docx`, `Assessment Handout-DS-89382.pdf`) are the originals, unmodified.
