@@ -1,0 +1,62 @@
+Fuel Evidence Checks - running the checks from the report
+File: Distance_log_1.xlsx
+======================================================================
+Read 21 rows from the Excel distance log.
+
+Row-by-row checks:
+----------------------------------------------------------------------
+Row  1  Brandon to Saskatoon             score  84.6%  missing date
+Row  2  Winnipeg to Brandon              score 100.0%  OK
+Row  3  Edmonton to Kelowna              score 100.0%  OK
+Row  4  Lankey to Burnaby                score 100.0%  OK
+Row  5  Brandon to Barrie                score  84.6%  missing date
+Row  6  Willowdale to Caledon            score 100.0%  OK
+Row  7  Kelowna to Langley               score 100.0%  OK
+Row  8  Red Deer to Regina               score  84.6%  missing date
+Row  9  Regina to Winnipeg               score  84.6%  missing date
+Row 10  Barrie, ON to Willowdale, ON     score 100.0%  OK
+Row 11  Thunder Bay to Kingston          score  53.8%  missing date; distance does not match: odometer 625 km, stated 1625 km (gap 1000 km); formula in End_Odometer: =106212+625
+Row 12  Red Deer, AB to Edmonton, AB     score 100.0%  OK
+Row 13  Sudbury to Thunder Bay           score  84.6%  missing date; formula in End_Odometer: =C14+E14
+Row 14  Thunder Bay to Brandon           score  84.6%  missing date; formula in End_Odometer: =C15+1144
+Row 15  Brandon to Prince Alber          score  84.6%  missing date; formula in End_Odometer: =C16+659
+Row 16  Prince Albert to Edmonton        score  84.6%  missing date; formula in End_Odometer: =C17+566
+Row 17  Caledon to Red Deer              score 100.0%  OK
+Row 18  Langley to Burnaby               score 100.0%  possible repeated distance: same odometer interval as row 4
+Row 19  Burnaby to Lankey                score 100.0%  OK
+Row 20  Brooks to Edmanton, AB           score  69.2%  distance does not match: odometer 498 km, stated 450 km (gap -48 km)
+Row 21  Consart, AB to Kamloops, BC      score 100.0%  OK
+
+======================================================================
+SUMMARY
+======================================================================
+Rows checked: 21
+Rows with a flag: 11
+Rows with no date: 9
+Rows with a formula in End_Odometer: 5
+    row 11: =106212+625
+    row 13: =C14+E14
+    row 14: =C15+1144
+    row 15: =C16+659
+    row 16: =C17+566
+Rows with a confidence score below 70%: 2
+    row 11 (Thunder Bay to Kingston): 53.8% - send to a person for review
+    row 20 (Brooks to Edmanton, AB): 69.2% - send to a person for review
+
+PDF log - distance splits (values read from the scanned pages):
+----------------------------------------------------------------------
+25 February 2022: 450 + 350 = 800 km, but the total is 850 km (gap 50 km) - FLAG: split does not add up
+31 January 2022: 600 + 200 = 800 km, but the total is 850 km (gap 50 km) - FLAG: split does not add up
+1 June 2022: total 530 km, Alberta split is MISSING (British Columbia 80 km) - FLAG: split does not add up
+6 May 2022: 600 + 220 = 820 km - adds up, OK
+
+Fuel split example - the 6 May 2022 trip (820 km, 500 L):
+----------------------------------------------------------------------
+Alberta share: 600 / 820 x 100 = 73.17%
+British Columbia share: 220 / 820 x 100 = 26.83%
+Alberta fuel: 500 x 600 / 820 = 365.85 L
+British Columbia fuel: 500 x 220 / 820 = 134.15 L
+Check: 365.85 + 134.15 = 500.00 L
+
+Done. A flag is not proof of an error or fraud.
+It tells the auditor what to check next.
